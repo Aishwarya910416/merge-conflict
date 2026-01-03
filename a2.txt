@@ -1,3 +1,7 @@
 hii
+<<<<<<< HEAD
 modifed a2.txt
 modifed by c4
+=======
+modifed a2.txt
+>>>>>>> feature-1
