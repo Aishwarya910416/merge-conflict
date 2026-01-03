@@ -1,7 +1,11 @@
 hii
 <<<<<<< HEAD
+<<<<<<< HEAD
 modified by b1
 modifed by c4
 =======
 modifies by a1
 >>>>>>> feature-1
+=======
+modified by b1
+>>>>>>> feature-2
