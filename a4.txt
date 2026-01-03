@@ -1,3 +1,7 @@
 hii
+<<<<<<< HEAD
 modifed by x2
 modifed by c4
+=======
+modifed by x2
+>>>>>>> feature-1a
